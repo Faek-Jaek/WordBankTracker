@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "wordbanktracker",
+  "version": "${version}",
+  "name": "WordBankTracker",
+  "description": "Tracks CivMC Wordbank recipes: auto-captures every recipe you complete (including exact heads, notes and lore), shows matches next to your Wordbank chest, and syncs to your own Google Sheet.",
+  "authors": ["Faek-Jaek"],
+  "contact": {
+    "homepage": "https://github.com/Faek-Jaek/WordBankTracker",
+    "sources": "https://github.com/Faek-Jaek/WordBankTracker",
+    "issues": "https://github.com/Faek-Jaek/WordBankTracker/issues"
+  },
+  "license": "MIT",
+  "icon": "assets/wordbanktracker/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.wordbanktracker.WordBankTrackerMod"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
